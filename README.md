@@ -1,34 +1,42 @@
 # Hi, I'm Linet
 
-Data Science and Analytics student building machine learning systems for real-world problems, with a particular interest in health.
+I'm completing a Bachelor of Data Science at KCA University in Nairobi, and I have finished my final exams. I use data to study problems in food, health and business, and I try to be clear about what the evidence can and cannot show.
 
-**Open to data science, ML, and AI roles.**
+**Open to graduate roles and internships in data analytics, data science and business intelligence.**
 
 ## Selected projects
 
+### [Rainfall and Maize Prices in Kenya](https://github.com/M-Linet/Local-vs-Breadbasket-Rainfall-and-Maize-Prices-in-Kenya)
+Do maize prices follow a market's own rain, or rain in the counties that grow most of the maize?
+- Combined World Food Programme prices for 14 markets with satellite rainfall going back to 1981
+- Found that an early result favouring breadbasket rain did not survive stricter testing, and changed the conclusion
+
+**Tools:** Python, pandas, statsmodels, SQL, pytest
+
 ### [Disease Outbreak Watch](https://github.com/M-Linet/disease-outbreak-watch) · [Live dashboard](https://m-linet.github.io/disease-outbreak-watch/)
-Scans East African news in English and Kiswahili for early signs of disease outbreaks, then extracts the disease, place, and case numbers and flags unusual rises.
-- Reached 83.5% cross-validated accuracy on 261 hand-labelled articles
-- Picked up Kenya's first confirmed Ebola case on the day it was confirmed when backtested
+Finds early reports of disease outbreaks in East African news, in English and Kiswahili.
+- Reached 83.5% cross-validated accuracy on 261 articles labelled by hand, against 57.5% for keyword rules
+- In a backtest, picked up Kenya's first confirmed Ebola case of 2026 on the day it was confirmed
 
 **Tools:** Python, scikit-learn, pandas, NLP, D3.js
 
 ### [Life Expectancy Forecasting](https://github.com/M-Linet/life-expectancy-forecasting) · [Live dashboard](https://life-expectancy-forecasting-3jhtj3bb3hdgrf2psdrj5k.streamlit.app/)
-Analyses what drove life expectancy changes across 185 countries from 2000 to 2023 and forecasts the outlook to 2030.
-- Backtested forecasts with an average error of 0.73 years, against 1.14 for a no-change baseline
-- Estimated how many years meeting the SDG health targets would add
+Explains changes in life expectancy across 185 countries since 2000 and projects them to 2030.
+- Average backtest error of 0.73 years, against 1.14 for assuming no change
+- In Kenya, women have passed their 2019 level by 1.3 years, while men have gained only 0.1
 
 **Tools:** Python, pandas, statsmodels, Plotly, Streamlit
 
-### [Healthcare Access Optimization System](https://github.com/M-Linet/Healthcare-Access-Optimization-System)
-A triage prototype that predicts a likely condition from symptoms, matches it to a level of care, and finds a suitable facility among 9,700+ in Kenya.
-- Traced a misleading 100% accuracy to duplicated, overly clean training data
-- Added rule-based emergency red flags that override the model
+### [Kenya Retail Intelligence](https://github.com/M-Linet/kenya-retail-intelligence)
+Sales, margin and stock analysis for a fictional supermarket chain, using simulated data.
+- 30 SQL analyses on a PostgreSQL model, with Power BI reporting
+- Separates headline growth of 10.3% from like for like growth of 6.3%
 
-**Tools:** Python, scikit-learn, FastAPI, SQLite, Leaflet
+**Tools:** SQL, PostgreSQL, Power BI, DAX, Python
 
-## Currently
+## Also worth a look
 
-Learning RAG and embeddings. More of my work lives in private repos, and I'm always happy to talk about AI projects.
+- [Healthcare Access Optimization System](https://github.com/M-Linet/Healthcare-Access-Optimization-System): a prototype that finds nearby health facilities in Kenya by level of care
+- [LindaPesa](https://github.com/M-Linet/lindapesa): a mobile money fraud detection system tested on simulated transactions
 
 **Get in touch:** [linetmaina.r@gmail.com](mailto:linetmaina.r@gmail.com)
