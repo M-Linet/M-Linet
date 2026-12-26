@@ -1,8 +1,8 @@
-# Hi, I'm Linet
+# Linet Muthoni
 
-I'm completing a Bachelor of Data Science at KCA University in Nairobi, and I have finished my final exams. I use data to study problems in food, health and business, and I try to be clear about what the evidence can and cannot show.
+I'm based in Nairobi. I use data to study problems in food, health and business, and I try to be clear about what the evidence can and cannot show.
 
-**Open to graduate roles and internships in data analytics, data science and business intelligence.**
+**Open to roles and internships in data analytics, data science and business intelligence.**
 
 ## Selected projects
 
